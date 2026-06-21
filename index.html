@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Grammar Learning</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f6f9;
+}
+
+header {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+header p {
+    margin-top: 8px;
+    opacity: 0.8;
+}
+
+.search-box {
+    margin-top: 15px;
+}
+
+.search-box input {
+    width: 90%;
+    max-width: 400px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+.container {
+    padding: 20px;
+}
+
+.section-title {
+    font-size: 18px;
+    margin: 15px 0;
+    color: #2c3e50;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #2c3e50;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    background: #eaf2ff;
+}
+
+.card h3 {
+    margin: 0;
+}
+
+.card p {
+    margin: 5px 0 0;
+    font-size: 13px;
+    color: #666;
+}
+
+@media(min-width:600px){
+    .grid{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>English Grammar Learning</h1>
+    <p>Learn step by step – from basics to advanced</p>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search topics (e.g. Noun, Tense...)">
+    </div>
+</header>
+
+<div class="container">
+
+    <div class="section-title">📚 Basic Grammar</div>
+    <div class="grid">
+
+        <a class="card" href="parts-of-speech.html">
+            <h3>Parts of Speech</h3>
+            <p>Noun, Verb, Adjective and more</p>
+        </a>
+
+        <a class="card" href="tenses.html">
+            <h3>Tenses</h3>
+            <p>Present, Past, Future</p>
+        </a>
+
+    </div>
+
+    <div class="section-title">⚡ Sentence Structure</div>
+    <div class="grid">
+
+        <a class="card" href="sentence-structure.html">
+            <h3>Sentence Structure</h3>
+            <p>How sentences are formed</p>
+        </a>
+
+        <a class="card" href="voice.html">
+            <h3>Active & Passive Voice</h3>
+            <p>Conversion rules explained</p>
+        </a>
+
+    </div>
+
+    <div class="section-title">🧠 Advanced Topics</div>
+    <div class="grid">
+
+        <a class="card" href="reported-speech.html">
+            <h3>Reported Speech</h3>
+            <p>Direct & Indirect Speech</p>
+            <a class="card" href="contact.html">
+    <h3>Contact & More Info</h3>
+    <p>Get support and website information</p>
+</a>
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
